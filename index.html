@@ -55,7 +55,7 @@ body{font-size:16px}header{height:60px;font-size:13px}.brand{font-size:20px;gap:
 small{font-size:11px}h3{font-size:22px}article img{width:68px}.offer .buy{font-size:16px;padding:15px 11px;gap:8px}
 footer{padding-bottom:100px}.bonuses{gap:10px}.bonuses .note{padding:20px}}
 @media(max-width:365px){.hero .buy:after{display:none}.actions a:last-child{font-size:13px}.brand{font-size:17px}header{gap:3px}.offer .buy{font-size:14px}}
-</style>
+#tour{color:#ffe1a9;font-weight:700}#tip{margin:0;padding:8px 16px;color:#163f37;background:#efe7d6;font:16px/1.35 system-ui}dialog.guided img{max-height:calc(93dvh - 220px);min-height:110px;object-fit:contain}#play{color:#154c40;text-decoration:underline}dialog .bar{gap:4px;flex-wrap:wrap}dialog button[hidden]{display:none}</style>
 </head>
 <body>
 <header class="wrap"><div class="brand"><svg viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 32Q12 25 2 27V6Q12 5 20 12Q28 5 38 6V27Q28 25 20 32V12M7 11Q13 11 17 15M23 15Q27 11 33 11"/><path stroke="#a46b20" d="M20 0V6M12 1L15 6M28 1L25 6"/></svg>La Biblia Conectada</div><a href="#muestra">Ver muestra</a></header>
@@ -73,7 +73,7 @@ footer{padding-bottom:100px}.bonuses{gap:10px}.bonuses .note{padding:20px}}
 <div><small>Lee tres páginas de la guía</small><h2>¿Qué conecta a Génesis con Éxodo?</h2>
 <p>Génesis termina con la familia de José en Egipto. Cuando empieza Éxodo, esa familia se ha convertido en un pueblo. La historia continúa aunque cambie el libro.</p>
 <p>Abre la muestra y mira cómo estudiar cada libro en dos pasos. Después, ubícalo en la línea del tiempo.</p></div>
-<div class="demo"><button data-page="0"><b>01</b><span>Génesis · Entiende la historia</span></button><button data-page="1"><b>02</b><span>Génesis · Conecta las ideas</span></button><button data-page="2"><b>03</b><span>Línea del tiempo</span></button></div>
+<div class="demo"><button id="tour"><b aria-hidden="true">▶</b><span>Ver recorrido guiado · 24 segundos</span></button><button data-page="0"><b>01</b><span>Génesis · Entiende la historia</span></button><button data-page="1"><b>02</b><span>Génesis · Conecta las ideas</span></button><button data-page="2"><b>03</b><span>Línea del tiempo</span></button></div>
 </div></section>
 <section class="wrap" id="bonos"><small>Incluidos en tu compra</small><h2>Cinco recursos para acompañar tu lectura</h2>
 <div class="bonuses"><article><img src="assets/bonus1-v3.webp" width="98" height="174" alt="" loading="lazy" decoding="async"><div><small>BONO 01</small><h3>21 días para entender la Biblia</h3><p>Una lectura breve para cada día, con una pregunta para reflexionar.</p></div></article><article><img src="assets/bonus2-v3.webp" width="98" height="174" alt="" loading="lazy" decoding="async"><div><small>BONO 02</small><h3>Quién es quién</h3><p>Una guía de 50 personajes para recordar dónde aparecen y qué papel cumplen.</p></div></article><article><img src="assets/bonus3-v3.webp" width="98" height="174" alt="" loading="lazy" decoding="async"><div><small>BONO 03</small><h3>50 conexiones entre los dos Testamentos</h3><p>Sigue un tema o una promesa del Antiguo Testamento y descubre dónde reaparece en el Nuevo.</p></div></article><article><img src="assets/bonus4-v3.webp" width="98" height="174" alt="" loading="lazy" decoding="async"><div><small>BONO 04</small><h3>Manual de interpretación bíblica</h3><p>Practica cómo leer un pasaje en su contexto antes de sacar conclusiones.</p></div></article><article><img src="assets/bonus5-v3.webp" width="98" height="174" alt="" loading="lazy" decoding="async"><div><small>BONO 05</small><h3>Historias bíblicas para toda la familia</h3><p>Comparte una historia y abre una conversación en casa.</p></div></article><article class="note"><small>¿Por dónde empezar?</small><h3>Empieza con 10 minutos.</h3><p>Abre las dos páginas de Génesis. Lee Génesis 12, del versículo 1 al 9. ¿Qué le promete Dios a Abram? Anota tu respuesta y vuelve a la guía.</p></article></div></section>
@@ -84,6 +84,7 @@ footer{padding-bottom:100px}.bonuses{gap:10px}.bonuses .note{padding:20px}}
 <section class="wrap faq"><h2>Preguntas frecuentes</h2>
 <details><summary>¿Necesito conocimientos previos?</summary><p>No. Puedes empezar por el libro que estés leyendo. La primera página te explica qué sucede y quién aparece. La segunda te ayuda a conectar las ideas. La guía acompaña tu lectura de la Biblia.</p></details>
 <details><summary>¿Incluye el Nuevo Testamento?</summary><p>El precio de US$ 6,90 incluye el Volumen I, dedicado al Antiguo Testamento, y los cinco bonos. El Volumen II se ofrece por separado. Los extras del pago son opcionales.</p></details>
+<details><summary>¿Qué archivo abro primero?</summary><p>Abre el PDF del Volumen I. Lee el panorama de la página 3 y sigue con Génesis en las páginas 5 y 6. Si prefieres una rutina diaria, elige el bono «21 días para entender la Biblia».</p></details>
 <details><summary>¿Cómo recibo los archivos?</summary><p>Una vez confirmado el pago, Hotmart te enviará las instrucciones de acceso al correo que indiques. Puedes leer los PDF en el celular, la tableta o la computadora. No se envían libros físicos.</p></details>
 <details><summary>¿Tengo que pagar cada mes?</summary><p>No. Solo pagas una vez. Antes de confirmar, revisa el total y los impuestos locales que puedan aplicarse.</p></details>
 <details><summary>¿Cómo funciona la garantía?</summary><p>Puedes solicitar un reembolso durante los 7 días posteriores a la compra según las condiciones de Hotmart.</p></details>
@@ -91,18 +92,33 @@ footer{padding-bottom:100px}.bonuses{gap:10px}.bonuses .note{padding:20px}}
 </main>
 <footer><div class="wrap"><span>La Biblia Conectada · Fabio</span><a href="#oferta">Ver oferta</a></div></footer>
 <div id="sticky" hidden><a class="buy" href="https://pay.hotmart.com/I107522621S?checkoutMode=10">Quiero la guía · US$ 6,90</a></div>
-<dialog aria-label="Muestra del Volumen I"><div class="bar"><strong id="label" aria-live="polite"></strong><button class="close" aria-label="Cerrar">×</button></div><img width="720" height="1280" alt=""><div class="bar"><button id="prev">← Anterior</button><span id="counter"></span><button id="next">Siguiente →</button></div></dialog>
+<dialog aria-label="Muestra del Volumen I"><div class="bar"><strong id="label" aria-live="polite"></strong><button class="close" aria-label="Cerrar">×</button></div><img width="720" height="1280" alt=""><p id="tip" hidden aria-live="polite"></p><div class="bar"><button id="prev">← Anterior</button><button id="play" hidden>Pausar</button><span id="counter"></span><button id="next">Siguiente →</button></div></dialog>
 <script>
 const modal=document.querySelector('dialog'),preview=modal.querySelector('img');
 const files=['05','06','83'], names=['Génesis · Entiende','Génesis · Conecta','Línea del tiempo'];
-let pos=0;
+let pos=0, timer=0, guided=false, running=false;
+const tips=['Busca a José en la historia de Génesis. ¿Por qué terminó su familia en Egipto?','Ahora lee Éxodo 1,1–7 en tu Biblia. La familia de Jacob ha crecido hasta formar un pueblo.','Ubica a los patriarcas y el éxodo en la línea del tiempo. ¿Qué cambió entre esos dos momentos?'];
+const tip=document.getElementById('tip'), play=document.getElementById('play');
+function pauseTour(){clearTimeout(timer);running=false;play.textContent='Continuar'}
+function scheduleTour(){
+ clearTimeout(timer);
+ if(!running||!modal.open||!guided)return;
+ timer=setTimeout(()=>{if(pos===2){pauseTour();play.textContent='Repetir'}else show(pos+1)},8000)
+}
+document.getElementById('tour').onclick=()=>{guided=running=true;play.textContent='Pausar';show(0)};
+play.onclick=()=>{if(running){pauseTour();return}running=true;const restart=play.textContent==='Repetir';play.textContent='Pausar';if(restart)show(0);else scheduleTour()};
+modal.addEventListener('close',()=>{pauseTour();guided=false});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&running)pauseTour()});
 function show(n){
  pos=(n+3)%3;
  const title=names[pos]+' · pág. '+Number(files[pos]);
  document.querySelector('#label').textContent=title;
  document.querySelector('#counter').textContent=(pos+1)+' / 3';
  preview.alt=title;preview.src='assets/p'+files[pos]+'.webp';
+ modal.classList.toggle('guided',guided);tip.hidden=play.hidden=!guided;tip.textContent=guided?tips[pos]:'';
  if(!modal.open)modal.showModal();
+ if(guided&&!running)play.textContent='Continuar';
+ scheduleTour();
 }
 document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>show(+b.dataset.page));
 modal.querySelector('.close').onclick=()=>modal.close();
